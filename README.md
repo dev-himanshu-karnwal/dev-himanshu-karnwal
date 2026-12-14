@@ -1,139 +1,70 @@
-<h1 align="center">Himanshu Karnwal</h1>
-<h3 align="center">
-Backend & Full Stack Engineer • System Design • Scalable Applications
-</h3>
-
----
-
-## Engineering Profile
-
-I build scalable backend systems, production-grade web applications, and architecture-focused software with strong emphasis on reliability, maintainability, and execution speed.
-
-My primary focus is backend engineering, system architecture, and real-world product development — not just building features, but designing systems that scale operationally and technically.
-
-I regularly operate across:
-- Backend Engineering
-- Full Stack Product Development
-- System Design & Architecture
-- Technical Leadership
-- Product Execution
-
----
-
-## Core Engineering Areas
-
-### Backend Systems
-- Node.js
-- NestJS
-- Express.js
-- Flask
-- REST APIs
-- Authentication & Authorization
-- RBAC Systems
-- Session Management
-- OTP & Secure Auth Flows
-- Modular Architecture
-
-### Frontend Engineering
-- React
-- Next.js
-- Angular
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-
-### Database & Data Layer
-- MongoDB
-- PostgreSQL
-- MySQL
-- SQLite
-- Query Optimization
-- Database Design
-- ORM / ODM Architecture
-
-### System Design & Scalability
-- Scalable API Design
-- Low-Level Design (LLD)
-- Design Patterns
-- Caching Strategies
-- Access Control Systems
-- Multi-Role Architectures
-- Clean Architecture
-- Service-Oriented Thinking
-
-### Cloud & DevOps
-- AWS
-- DigitalOcean
-- Vercel
-- CI/CD Concepts
-- Environment & Deployment Management
-
-### Automation & Tooling
-- Chrome Extensions
-- Workflow Automation
-- Telegram Bots
-- Web Scraping
-- DOM Automation
-
----
-
-## Industry & Product Experience
-
-### HRTech & Workforce Platforms
-- Blue-collar job platforms
-- Role-based systems
-- Employer/worker workflows
-- Access-control-driven systems
-
-### SaaS & Internal Platforms
-- Multi-role dashboards
-- Admin systems
-- Operational tooling
-- Scalable business workflows
-
-### Hospitality & Ordering Systems
-- QR-based ordering systems
-- Real-time operational flows
-- Restaurant management systems
-
-### Browser & Automation Systems
-- Chrome extension development
-- Browser workflow tooling
-- Data extraction systems
-
----
-
-## Engineering Philosophy
-
-I prefer:
-- scalable systems over quick hacks
-- maintainable architecture over short-term speed
-- execution with ownership over isolated coding
-- practical engineering over theoretical complexity
-
-I learn primarily by building production systems and solving real operational problems.
-
----
-
-## Current Focus
-
-- Advanced backend architecture
-- Distributed systems fundamentals
-- AWS & cloud-native engineering
-- Scalable system design
-- Performance optimization
-- Production-grade infrastructure patterns
-
----
-
-## GitHub Stats
+<h1 align="center">Hi, I'm Himanshu Karnwal 👋</h1>
+<h3 align="center">Full-stack engineer who owns the lifecycle — from architecture and APIs to production.</h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-himanshu-karnwal&theme=dark" />
+  <a href="https://dev-himanshu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/himanshukarnwal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:himanshukar1810@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.upwork.com/freelancers/~017eb84097d19f139a"><img src="https://img.shields.io/badge/Hire%20on%20Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://dev-himanshu.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-4B5563?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 </p>
 
 ---
 
-## Connect
+### 🧑‍💻 About me
+Software engineer based in India, working with teams remotely. I take products from discovery to production: greenfield builds, feature delivery, and hardening existing systems.
 
-- GitHub: https://github.com/dev-himanshu-karnwal
+- 🧱 **Systems & APIs:** NestJS, Node.js, PostgreSQL, multi-tenant SaaS, RBAC, secure auth flows
+- 🖥️ **Full stack:** React and Next.js frontends on top of APIs I design
+- 🚀 **End-to-end ownership:** architecture → APIs → CI/CD → deployment
+- 🌱 **Going deeper on:** distributed systems, cloud-native AWS, performance optimization
+
+**5+ years building · 20+ products shipped · 500+ HackerRank problems**
+
+### 🚀 Featured projects
+
+#### ⚙️ Platforms & backend systems
+
+| Project | What it is | Stack |
+|---|---|---|
+| **SearchOps** | _One-line description_ · _Your role_ | _Stack_ |
+| [**Event-Driven Notification & Analytics**](https://dev-himanshu.vercel.app/projects) | Serverless event processing with fan-out notifications and analytics pipelines · _Backend & cloud engineer_ | AWS Lambda · EventBridge · SQS · DynamoDB |
+| [**Oasis Notes**](https://dev-himanshu.vercel.app/projects/oasis-notes) | Multi-tenant productivity SaaS with tenant isolation, RBAC and workspace dashboards · _Full stack engineer_ | NestJS · PostgreSQL · Next.js |
+| [**Blue-Collar Workforce Platform**](https://dev-himanshu.vercel.app/projects/blue-collar-workforce-platform) | Trust-first hiring platform connecting skilled trade workers with verified employers · _Founding engineer, DevOps_ | React Native (Expo) · NestJS · MongoDB |
+| [**RapidDine**](https://dev-himanshu.vercel.app/projects/rapiddine) | Restaurant ordering with a real-time kitchen queue and operational analytics · _Full stack, DevOps_ | React · Node.js · Socket.io · MongoDB |
+
+#### 💰 Finance tools
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Kameti Ledger**](https://dev-himanshu.vercel.app/projects/kameti-ledger) | Desktop ledger for chit funds with payment tracking, audit trails and flexible installments · _Tech lead_ | Electron · React · PostgreSQL |
+| [**KharchaBook**](https://dev-himanshu.vercel.app/projects/kharchabook) | Cash-flow tracking across income, expenses, recurring liabilities and multiple accounts · _Full stack engineer_ | Next.js · Supabase · PostgreSQL |
+| [**Rangers FX**](https://dev-himanshu.vercel.app/projects/forex-network-platform) | Multi-role forex and referral platform with wallets, commission workflows and partner hierarchies · _Full stack engineer_ | Next.js · Node.js · MongoDB |
+
+#### 🧩 Browser & frontend
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**100x.bot**](https://dev-himanshu.vercel.app/projects/100x-bot) | AI browser automation: Chrome extension workflows, smart tables, multi-agent actions · _Frontend & extension dev_ | React · Next.js · Chrome Extension APIs |
+| [**TypoLens**](https://dev-himanshu.vercel.app/projects/typolens-chrome-extension) | Chrome extension for context-aware spelling and grammar fixes | TypeScript · React · Chrome APIs |
+| [**PlantArk**](https://dev-himanshu.vercel.app/projects/plantark) | Multi-vendor marketplace for plants and gardening supplies in Australia · _Frontend engineer, web designer_ | Next.js · TypeScript · REST APIs |
+
+<p align="right"><a href="https://dev-himanshu.vercel.app/projects">See all projects with details →</a></p>
+
+### 🛠️ Tech stack
+
+| | |
+|---|---|
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,flask,ts,python" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite" /> |
+| **Cloud & tools** | <img src="https://skillicons.dev/icons?i=aws,vercel,git,github" /> + DigitalOcean |
+
+### 🏗️ Domains I've built for
+
+**HRTech** (blue-collar job platforms, employer/worker flows) · **SaaS & internal tools** (multi-role dashboards, admin systems) · **Hospitality** (QR ordering, real-time restaurant ops) · **Browser automation** (Chrome extensions, scraping, Telegram bots)
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img
