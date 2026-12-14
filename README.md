@@ -55,16 +55,25 @@ Software engineer based in India, working with teams remotely. I take products f
 
 | | |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,flask,ts,python" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,flask,fastapi,ts,python" /> + Fastify |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind" /> |
 | **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite" /> |
 | **Cloud & tools** | <img src="https://skillicons.dev/icons?i=aws,vercel,git,github" /> + DigitalOcean |
 
 ### 🏗️ Domains I've built for
 
-**HRTech** (blue-collar job platforms, employer/worker flows) · **SaaS & internal tools** (multi-role dashboards, admin systems) · **Hospitality** (QR ordering, real-time restaurant ops) · **Browser automation** (Chrome extensions, scraping, Telegram bots)
+- 👷 **HRTech & workforce** — blue-collar hiring platforms, employer/worker flows, trust and verification
+- 🏢 **Multi-tenant SaaS** — tenant isolation, RBAC, multi-role dashboards, admin and internal tools
+- 💱 **Fintech** — forex trading platforms, wallets, commission engines, referral and partner hierarchies
+- 📒 **Finance & ledger tools** — chit fund management, cash-flow tracking, installments and audit trails
+- 🛒 **E-commerce marketplaces** — multi-vendor storefronts and catalog-driven shopping
+- 🍽️ **Hospitality** — QR ordering, real-time kitchen queues, restaurant operations analytics
+- 🤖 **AI & browser automation** — Chrome extensions, multi-agent browser actions, scraping, Telegram bots
+- ☁️ **Event-driven cloud systems** — serverless fan-out notifications and analytics pipelines on AWS
 
+  
 ### 📊 GitHub stats
 
 <p align="center">
-  <img
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-himanshu-karnwal&theme=dark" alt="GitHub streak" />
+</p>
